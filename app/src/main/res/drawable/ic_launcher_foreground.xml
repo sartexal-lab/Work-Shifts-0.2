@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- крепления календаря -->
+    <path
+        android:fillColor="#8FA8CC"
+        android:pathData="M40,26 h4 v10 h-4 z" />
+    <path
+        android:fillColor="#8FA8CC"
+        android:pathData="M64,26 h4 v10 h-4 z" />
+    <!-- корпус календаря -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,34 h40 a4,4 0 0 1 4,4 v40 a4,4 0 0 1 -4,4 h-40 a4,4 0 0 1 -4,-4 v-40 a4,4 0 0 1 4,-4 z" />
+    <!-- шапка календаря -->
+    <path
+        android:fillColor="#DCE6F2"
+        android:pathData="M34,34 h40 a4,4 0 0 1 4,4 v6 h-48 v-6 a4,4 0 0 1 4,-4 z" />
+    <!-- сетка смен -->
+    <path
+        android:fillColor="#B9C7DE"
+        android:pathData="M37,51 a2,2 0 0 1 2,-2 h5 a2,2 0 0 1 2,2 v5 a2,2 0 0 1 -2,2 h-5 a2,2 0 0 1 -2,-2 z" />
+    <path
+        android:fillColor="#B9C7DE"
+        android:pathData="M48,51 a2,2 0 0 1 2,-2 h5 a2,2 0 0 1 2,2 v5 a2,2 0 0 1 -2,2 h-5 a2,2 0 0 1 -2,-2 z" />
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M59,51 a2,2 0 0 1 2,-2 h5 a2,2 0 0 1 2,2 v5 a2,2 0 0 1 -2,2 h-5 a2,2 0 0 1 -2,-2 z" />
+    <path
+        android:fillColor="#B9C7DE"
+        android:pathData="M37,62 a2,2 0 0 1 2,-2 h5 a2,2 0 0 1 2,2 v5 a2,2 0 0 1 -2,2 h-5 a2,2 0 0 1 -2,-2 z" />
+    <path
+        android:fillColor="#4FA3E3"
+        android:pathData="M48,62 a2,2 0 0 1 2,-2 h5 a2,2 0 0 1 2,2 v5 a2,2 0 0 1 -2,2 h-5 a2,2 0 0 1 -2,-2 z" />
+    <path
+        android:fillColor="#B9C7DE"
+        android:pathData="M59,62 a2,2 0 0 1 2,-2 h5 a2,2 0 0 1 2,2 v5 a2,2 0 0 1 -2,2 h-5 a2,2 0 0 1 -2,-2 z" />
+    <path
+        android:fillColor="#B9C7DE"
+        android:pathData="M37,73 a2,2 0 0 1 2,-2 h5 a2,2 0 0 1 2,2 v5 a2,2 0 0 1 -2,2 h-5 a2,2 0 0 1 -2,-2 z" />
+    <path
+        android:fillColor="#B9C7DE"
+        android:pathData="M48,73 a2,2 0 0 1 2,-2 h5 a2,2 0 0 1 2,2 v5 a2,2 0 0 1 -2,2 h-5 a2,2 0 0 1 -2,-2 z" />
+    <path
+        android:fillColor="#B9C7DE"
+        android:pathData="M59,73 a2,2 0 0 1 2,-2 h5 a2,2 0 0 1 2,2 v5 a2,2 0 0 1 -2,2 h-5 a2,2 0 0 1 -2,-2 z" />
+</vector>
