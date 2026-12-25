@@ -12,6 +12,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Unpack project archive
+        run: unzip -o "shifts_app_mvp (4).zip" -d .
+
       - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
