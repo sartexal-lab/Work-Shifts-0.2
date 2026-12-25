@@ -15,6 +15,12 @@ jobs:
       - name: Unpack project archive
         run: unzip -o "shifts_app_mvp (4).zip" -d .
 
+      - name: Compile fixes
+        run: |
+          sed -i 's/color = MaterialTheme.colorScheme.onSurfaceVariant/color = androidx.compose.material3.MaterialTheme.colorScheme.onSurfaceVariant/' app/src/main/java/com/shiftsapp/ui/screens/SettingsScreen.kt
+          sed -i 's/Spacer(Modifier.width(8.dp))/Spacer(Modifier.height(8.dp))/' app/src/main/java/com/shiftsapp/ui/screens/SettingsScreen.kt
+          sed -i 's/else fmtNum(data.pay.advancePercent)/else com.shiftsapp.ui.common.fmtNum(data.pay.advancePercent)/' app/src/main/java/com/shiftsapp/ui/screens/StatsScreen.kt
+
       - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
